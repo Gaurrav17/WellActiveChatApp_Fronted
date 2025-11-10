@@ -1,0 +1,13 @@
+Use Search Params if possible in Applayout.jsx //Completed
+AvatarCard Error
+TO Do Add Div in togin.jsx With background color  ref 4:44:00
+Add Colour ref 5:56:42
+
+see avatar in part 2
+ref 2:18;
+or begining in chat models;
+
+todo transformImage 1:36:19, 1:57:50
+
+see 3:00
+
